@@ -1,0 +1,30 @@
+{
+  "name": "ai-agent-finance-manager",
+  "version": "1.0.0",
+  "description": "Financial management templates and scripts for AI Agents and digital workers",
+  "main": "scripts/finance-summary.js",
+  "scripts": {
+    "summary": "node scripts/finance-summary.js",
+    "roi": "node scripts/roi-calculator.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dagangtj/ai-agent-finance-manager.git"
+  },
+  "keywords": [
+    "ai-agent",
+    "finance",
+    "budget",
+    "tracking",
+    "automation",
+    "bounty",
+    "crypto",
+    "income"
+  ],
+  "author": "dagangtj",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/dagangtj/ai-agent-finance-manager/issues"
+  },
+  "homepage": "https://github.com/dagangtj/ai-agent-finance-manager#readme"
+}
